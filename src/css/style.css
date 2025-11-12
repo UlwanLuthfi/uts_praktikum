@@ -1,0 +1,27 @@
+body {
+  font-family: 'Comic Relief', system-ui;
+}
+
+.breadcrumbs {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.border-tebal {
+  border: 3px solid black;
+}
+
+.input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+button {
+  width: fit-content;
+  background-color: white;
+  border: 1px solid black;
+  padding: 5px 10px;
+  box-shadow: 3px 3px 0 black;
+}
